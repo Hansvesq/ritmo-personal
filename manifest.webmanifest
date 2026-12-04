@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Ritmo · Entrenamiento y hábitos",
+  "short_name": "Ritmo",
+  "description": "Tu diario personal de entrenamiento, hábitos y descanso.",
+  "lang": "es-CR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#151716",
+  "background_color": "#151716",
+  "icons": [
+    {"src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
